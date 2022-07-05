@@ -4,7 +4,7 @@ let alarmBtn = document.querySelector("button");
 let notSetAlarm = document.querySelector("p");
 let content = document.querySelector(".content");
 let alarmTime,alarmSet = false;
-let ringAlarm = new Audio("./sound.mp3");
+let ringAlarm = new Audio("https://naghmatiphone.com/download/view/63195");
 infoOpen = false;
 
 
